@@ -10,7 +10,9 @@ JavaScript es dinámico, por lo que sus variables pueden ir cambiando, haciendol
 Los tipos de datos nos sirven para definir el comportamiento de los datos. Algunos tipos de datos en JavaScript son los siguientes.
 * **Numero (number):** Estos pueden incluir numeros enteros o numeros flotantes, por ejemplo el 33 o -54
 * **BigInt:** representa valores numéricos que son demasiado grandes para ser representados por el tipo de dato number.
-* **String:** Un string en JavaScript es una cadena de caracteres y debe colocarse entre comillas, asi "Hola mundo"
+* **String:** Un string en JavaScript es una cadena de caracteres y debe colocarse entre comillas, asi 'Hola mundo' Es importante saber que las cadenas de caracteres son inmutables. Es decir, que una vez creada una cadena, su contenido no se puede modificar. En su lugar, cuando quieras modificar una cadena, debes crear una nueva que represente la versión modificada. por ejemplo
+`let nombre = "Aroa Caicedo"
+nombre = "Saioa Caicedo"`
 * **Boolean:** El booleano es de tipo logico lo cual quiere decir que tiene sólo dos valores posibles: true y false.
 * **Undefined (indefinido):** El significado de undefined es una variable que no ha sido declarada y que no tiene un valor asignado.
 * **Null(nulo):** El valor especial null representa vacio, cuando no hay ningun valor.
