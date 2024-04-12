@@ -2,9 +2,18 @@
 
 ## 1.¿Qué diferencia a Javascript de cualquier otro lenguaje de programación?
 
-Javascript se diferencia de cualquier otro lenguaje de programacion porque puede ser interpretado por el navegador directamente, no necesita de servidor para se procesado
+Javascript se diferencia de cualquier otro lenguaje de programacion porque es el unico que puede ser interpretado por el navegador directamente, no necesita de servidor para procesar el codigo.
+JavaScript es dinámico, por lo que sus variables pueden ir cambiando, haciendolo mas flexible y sencillo a la hora de aprenderlo y trabajar en él.
 
 ## 2.¿Cuáles son algunos tipos de datos JS?
+
+Los tipos de datos nos sirven para definir el comportamiento de los datos. Algunos tipos de datos en JavaScript son los siguientes.
+* **Numero (number):** Estos pueden incluir numeros enteros o numeros flotantes, por ejemplo el 33 o -54
+* **BigInt:** representa valores numéricos que son demasiado grandes para ser representados por el tipo de dato number.
+* **String:** Un string en JavaScript es una cadena de caracteres y debe colocarse entre comillas, asi "Hola mundo"
+* **Boolean:** El booleano es de tipo logico lo cual quiere decir que tiene sólo dos valores posibles: true y false.
+* **Undefined (indefinido):** El significado de undefined es una variable que no ha sido declarada y que no tiene un valor asignado.
+* **Null(nulo):** El valor especial null no pertenece a ninguno de los tipos descritos anteriormente.
 
 ## 3.¿Cuáles son las tres funciones de String en JS?
 
