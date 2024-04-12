@@ -13,7 +13,10 @@ Los tipos de datos nos sirven para definir el comportamiento de los datos. Algun
 * **String:** Un string en JavaScript es una cadena de caracteres y debe colocarse entre comillas, asi "Hola mundo"
 * **Boolean:** El booleano es de tipo logico lo cual quiere decir que tiene sólo dos valores posibles: true y false.
 * **Undefined (indefinido):** El significado de undefined es una variable que no ha sido declarada y que no tiene un valor asignado.
-* **Null(nulo):** El valor especial null no pertenece a ninguno de los tipos descritos anteriormente.
+* **Null(nulo):** El valor especial null representa vacio, cuando no hay ningun valor.
+
+Cuando no sabemos el tipo de dato de alguna variable podemos usar el operador typeof para conocerlo, por ejemplo:
+`console.log(typeof 'Hola, mundo'); // string`.
 
 ## 3.¿Cuáles son las tres funciones de String en JS?
 
