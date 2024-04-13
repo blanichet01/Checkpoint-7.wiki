@@ -61,7 +61,6 @@ En JavaScript los strings tienen funciones bastante interesantes, las cuales se 
 Relizaremos Modificacion sobre la siguiente cadena de texto para ir viendo como se ejecutan las funciones `const text = "Los bebes son adorables";`
 
 
-
 ## 4.¿Qué es un condicional?
 
 Como su mismo nombre lo indica una condicional, es una condición que permite tomar una opción u otra según se necesite, por ejemplo si tengo dos números y quiero sumar esos dos números si son mayores que 5 o restarlos si son menores que 5, el uso de condicionales me permite estructurar mi código de manera que pueda cumplir con estas condiciones teniendo en cuenta todas las opciones que se puedan presentar. De la siguiente forma.
