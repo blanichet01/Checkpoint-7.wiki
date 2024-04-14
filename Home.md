@@ -60,10 +60,73 @@ En JavaScript los strings tienen funciones bastante interesantes, las cuales se 
 
 Relizaremos Modificacion sobre la siguiente cadena de texto para ir viendo como se ejecutan las funciones `const text = "Los bebes son adorables";`
 
+![](https://github.com/blanichet01/Checkpoint-7/blob/main/Captura.PNG)
 
 ## 4.¿Qué es un condicional?
 
-Como su mismo nombre lo indica una condicional, es una condición que permite tomar una opción u otra según se necesite, por ejemplo si tengo dos números y quiero sumar esos dos números si son mayores que 5 o restarlos si son menores que 5, el uso de condicionales me permite estructurar mi código de manera que pueda cumplir con estas condiciones teniendo en cuenta todas las opciones que se puedan presentar. De la siguiente forma.
+Como su mismo nombre lo indica un condicional, es una condición que permite tomar una opción u otra según se necesite.  
+
+La forma de implementar condiciones es:  
+  
+ ``if (condición) { ``
+
+  ``código a ejecutar si la condición es verdadera``
+
+``} else {``
+
+  ``ejecuta este otro código si la condición es falsa``
+
+``}  ``
+
+
+Por ejemplo si tengo dos números y quiero sumar esos dos números si son mayores que 5 y restarlos si son menores que 5, el uso de condicionales me permite estructurar mi código de manera que pueda cumplir con estas condiciones teniendo en cuenta todas las opciones que se puedan presentar, asi.
+
+`var num_uno = 6;`  
+
+`var num_dos = 8;`  
+
+`if (num_uno && num_dos > 5) {`  // _**&& es el operador logico y**_ 
+
+  `var suma = num_uno + num_dos;`  
+
+  `console.log(suma);` // _**resultado: 14 aqui termina de ejecutarse el codigo porque ya se cumplio la condicion **_
+
+`} else {`  
+
+  `var resta = num_uno - num_dos;`  
+
+  `console.log(resta);`  
+
+`}`
+
+Cuando tenemos una situacion en la que necesitas ejecutar mas de dos condiciones podemos usar else if(condicion){} de la siguiente forma, por ejemplo si tengo dos números y quiero sumar esos dos números si son mayores que 5 y menores que 10, restarlos si son menores que 5 y multiplicarlos si son mayores que 10, lo puedo hacer de la siguiente manera:
+
+`var num_uno = 11;`  
+
+`var num_dos = 11;`  
+
+`if ((num_uno && num_dos > 5 ) && (num_uno && num_dos < 10)){`  
+
+  `var suma = num_uno + num_dos;`  
+
+  `console.log(suma);`  
+
+`} else if(num_uno && num_dos > 10){`  
+
+  `var plus = num_uno * num_dos;`  //_**resultado: 121 aqui termina de ejecutarse el codigo porque ya se cumplio la condicion**_
+
+  `console.log(plus);`  
+
+`}`  
+
+`else {`  
+
+ `var  resta = num_uno - num_dos;`  
+
+  `console.log(resta);`  
+
+`}`
+
 
 ## 5.¿Qué es un operador ternario?
 
