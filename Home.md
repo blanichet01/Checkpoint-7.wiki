@@ -44,7 +44,7 @@ Es probablemente la más utilizada y la más fácil de recordar, sobre todo si y
  
 `}; `   
 
-`add(5,6); `_** //Resultado: 11**_
+`add(5,6); `  **_//Resultado: 11_**
 
 ### Por expresión
 Este tipo de declaración consiste básicamente en guardar una función en una variable, para así ejecutar la variable como si fuera una función. 
@@ -61,7 +61,7 @@ Este tipo de declaración consiste básicamente en guardar una función en una v
 Este tipo de declaración es la menos recomendada y casi no se utiliza. Únicamente nos ayuda a recordar que las funciones también son tipos de objetos en JavaScript.
 
 `const greetings = new Function("return 'Hola';");`  
-`greetings (); ` _**// Resultado: 'Hola'**_
+`greetings (); ` **_// Resultado: 'Hola'_**
 
 Estos tres tipos de funciones las podemos definir nosotros mismos; sin embargo, los tipos de datos en JavaScript tienen un conjunto propio de funciones disponibles con los que podemos trabajar. 
 
@@ -95,7 +95,7 @@ Por ejemplo si tengo dos números y quiero sumar esos dos números si son mayore
 
 `var num_dos = 8;`  
 
-`if (num_uno && num_dos > 5) {`  // _**&& es el operador logico y**_ 
+`if (num_uno && num_dos > 5) {`   _**//&& es el operador logico y**_ 
 
   `var suma = num_uno + num_dos;`  
 
@@ -213,6 +213,6 @@ La palabra clave "this" en JavaScript es muy utiliza en funciones y clases para 
 
 `};`  
 
-`console.log(hola.func()); // **_resultado: "Hola mundo!"`_**
+`console.log(hola.func());`  **_//Resultado: "Hola mundo!"_**
 
 Esta variable tiene dos propiedades, texto y func. Aquí, this hace referencia a la constante hola, pues es el objeto al que pertenece en este contexto. Entonces, al hacer que la función nos devuelva la propiedad this.texto, el programa entiende que lo que hará realmente es devolvernos la propiedad hola.texto.
