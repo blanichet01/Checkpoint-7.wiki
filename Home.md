@@ -99,7 +99,7 @@ Por ejemplo si tengo dos números y quiero sumar esos dos números si son mayore
 
   `var suma = num_uno + num_dos;`  
 
-  `console.log(suma);` // _**Resultado: 14 aqui termina de ejecutarse el codigo porque ya se cumplio la condicion **_
+  `console.log(suma);`  _**//Resultado: 14 aqui termina de ejecutarse el codigo porque ya se cumplio la condicion **_
 
 `} else {`  
 
